@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gym Membership</title>
+</head>
+<body>
+
+  <h1>Membership Plans</h1>
+
+  <!-- Table with caption and 3 data rows -->
+  <table border="1" cellpadding="8">
+    <caption>Our Gym Membership Plans</caption>
+    <tr>
+      <th>Plan</th>
+      <th>Duration</th>
+      <th>Fee</th>
+    </tr>
+    <tr>
+      <td>Basic</td>
+      <td>1 Month</td>
+      <td>₹1,000</td>
+    </tr>
+    <tr>
+      <td>Standard</td>
+      <td>6 Months</td>
+      <td>₹5,000</td>
+    </tr>
+    <tr>
+      <td>Premium</td>
+      <td>12 Months</td>
+      <td>₹9,000</td>
+    </tr>
+  </table>
+
+  <h2>Our Jingle</h2>
+
+  <!-- Audio player with controls -->
+  <audio controls>
+<source src="happy_diwali_remix.mp3" type="audio/mpeg">  </audio>
+
+  <h2>Join Now</h2>
+
+  <!-- Registration form -->
+  <form action="#" method="post">
+
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">E-mail:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <label for="age">Age:</label><br>
+    <input type="number" id="age" name="age" min="16" max="80" required><br><br>
+
+    Gender:<br>
+    <input type="radio" id="male" name="gender" value="male" required>
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label><br><br>
+
+    <label for="plan">Plan:</label><br>
+    <select id="plan" name="plan">
+      <option value="basic">Basic</option>
+      <option value="standard">Standard</option>
+      <option value="premium">Premium</option>
+    </select><br><br>
+
+    <button type="submit">Register</button>
+
+  </form>
+
+</body>
+</html>
