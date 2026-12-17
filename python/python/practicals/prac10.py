@@ -1,0 +1,6 @@
+python_set =set(input("Enter a list of numbers separated by spaces: ").split())
+java_set = set(input("Enter another list of numbers separated by spaces: ").split())
+print("\nUnion of the two sets:", python_set | java_set)
+print("Intersection of the two sets:", python_set & java_set)
+print("symmetric difference of the two sets:", python_set ^ java_set)
+print("only python_set:", python_set - java_set)
