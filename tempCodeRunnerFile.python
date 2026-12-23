@@ -1,0 +1,4 @@
+meals = [("Poha", 250), ("Thali", 800), ("Pizza", 650), ("Salad", 150)]
+
+kj=list(map(lambda m:m[1]*4.184,meals))
+print(kj)

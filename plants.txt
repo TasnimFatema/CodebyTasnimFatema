@@ -1,0 +1,3 @@
+Rose,Small,5
+Tulsi,Medium,8
+Rose,Large,3
